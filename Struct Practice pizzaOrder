@@ -1,0 +1,59 @@
+internal class Program
+{
+    struct customer
+    {
+        public string Name;
+        public string Address;
+        public int Number;
+        public int NoPizzas;
+        public double PizzaSize;
+        public string Toppings;
+        public bool Delivery;
+    }
+    private static void Main(string[] args)
+    {
+        List<customer> OrderLists = new List<customer>();
+        customer OrderList = new customer();
+
+        while (true)
+        {
+            Console.WriteLine("Enter custromer name, or press Q to Quit");
+            OrderList.Name = Console.ReadLine();
+            if (OrderList.Name == "Q")
+            {
+                break;
+            }
+
+            Console.WriteLine("Enter Customer Address:");
+            OrderList.Address = Console.ReadLine();
+
+            Console.WriteLine("Enter Customer Phone Number:");
+            OrderList.Number = Convert.ToInt32(Console.ReadLine());
+
+            Console.WriteLine("Enter Amount of Pizzas:");
+            OrderList.NoPizzas = Convert.ToInt32(Console.ReadLine());
+
+            Console.WriteLine("Enter Pizza Size:");
+            OrderList.PizzaSize = Convert.ToInt32(Console.ReadLine());
+
+            Console.WriteLine("Enter the Chosen Toppings");
+            OrderList.Toppings = Console.ReadLine();
+
+            Console.WriteLine("Enter Yes or No for Delivery");
+            string DeliveryChoice = Console.ReadLine();
+
+            if (DeliveryChoice == "Yes")
+            {
+                OrderList.Delivery = true;
+            } else
+            {
+                OrderList.Delivery = false;
+            }
+
+            
+
+
+
+        }
+    }
+}
