@@ -1,0 +1,28 @@
+internal class Program
+{
+    struct Pet
+    {
+        public int Age;
+        public string Name;
+        public string Breed;
+        public int Weight;
+    }
+
+    private static void Main(string[] args)
+    {
+        List<Pet> PetStorePets = new List<Pet>();
+        Pet Dog1 = new Pet();
+
+        Console.WriteLine("Dog1 Age:");
+        Dog1.Age = Convert.ToInt32(Console.ReadLine());
+
+        Console.WriteLine("Dog1 Name:");
+        Dog1.Name = Console.ReadLine();
+
+        Console.WriteLine("Dog1 Breed:");
+        Dog1.Breed = Console.ReadLine();
+
+        Console.WriteLine("Dog1 Weight:");
+        Dog1.Weight = Convert.ToInt32(Console.ReadLine());
+    }
+}
